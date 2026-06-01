@@ -4,11 +4,8 @@ A modern Travel Planner web application built with React.
 
 ## Features
 
-* Responsive and modern user interface
 * Popular destination cards
 * Travel search section
-* Attractive hero banner
-* Mobile-friendly design
 * Fast performance using React and Vite
 
 ## Technologies Used
